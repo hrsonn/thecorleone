@@ -244,13 +244,38 @@ Verifique também manualmente:
 
 ## Equipe
 
-| Integrante | Responsabilidade |
-|---|---|
-| **Nome do integrante 1** | Papel / contribuição no projeto |
-| **Nome do integrante 2** | Papel / contribuição no projeto |
-| **Nome do integrante 3** | Papel / contribuição no projeto |
+O projeto **THE CORLEONE — The Cinematic Legacy** foi desenvolvido por:
 
-> Atualize esta seção com os nomes e as contribuições reais de cada integrante. Se a equipe tiver dois integrantes, remova a terceira linha.
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/hrsonn">
+<img src="https://github.com/hrsonn.png" width="120px" alt="Harrison GitHub Avatar"/>
+<br />
+<strong>Harrison</strong>
+</a>
+<br />
+<a href="https://github.com/hrsonn">@hrsonn</a>
+<br />
+<sub>Desenvolvedor</sub>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/vitorjohnny">
+<img src="https://github.com/vitorjohnny.png" width="120px" alt="Vitor GitHub Avatar"/>
+<br />
+<strong>Vitor</strong>
+</a>
+<br />
+<a href="https://github.com/vitorjohnny">@vitorjohnny</a>
+<br />
+<sub>Desenvolvedor</sub>
+</td>
+</tr>
+</table>
+
+</div>
 
 ## Objetivo acadêmico
 
@@ -270,7 +295,10 @@ O desenvolvimento do THE CORLEONE aplica conhecimentos de Flutter e Dart em uma 
 
 <div align="center">
 
-**THE CORLEONE — THE CINEMATIC LEGACY**  
+**THE CORLEONE — THE CINEMATIC LEGACY**
+
 *Uma história. Três filmes. Um legado.*
+
+Desenvolvido por [Harrison](https://github.com/hrsonn) e [Vitor](https://github.com/vitorjohnny).
 
 </div>
